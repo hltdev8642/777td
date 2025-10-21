@@ -1,0 +1,20 @@
+en_name = Boeing 777 Plane MOD
+
+author = Comunity :D
+
+en_description = Model of Boeing 777 in size 1:1 1vox=10cm
+will be updated a lot by time, this is early version
+
+Future updates:
+
+better plane model
+functionable engines
+driveable
+lights
+
+Future projects:
+
+Boeing 747
+Boeing 737 (soon)
+Airbus 380
+Airbus 320

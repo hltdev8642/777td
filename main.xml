@@ -1,0 +1,20 @@
+<scene version="1.6.3" shadowVolume="200 100 200">
+	<environment template="sunny" skyboxrot="-45"/>
+	<voxbox pos="-190.0 -0.6 -540.0" size="4000 1 10000" color="0.24 0.24 0.24">
+		<vox pos="255.2 0.1 880.29999" rot="0.0 90.0 0.0" file="MOD/-tearthunder Airfield start .vox"/>
+		<vox pos="255.2 0.1 680.29999" rot="0.0 90.0 0.0" file="MOD/-tearthunder Airfield part big start.vox"/>
+		<vox pos="255.2 0.1 480.29999" rot="0.0 90.0 0.0" file="MOD/-tearthunder Airfield part big.vox"/>
+		<vox pos="255.2 0.1 280.29999" rot="0.0 90.0 0.0" file="MOD/-tearthunder Airfield part big.vox"/>
+		<vox pos="255.2 0.1 80.29999" rot="0.0 90.0 0.0" file="MOD/-tearthunder Airfield part big.vox"/>
+	</voxbox>
+	<boundary>
+		<vertex pos="-499.64999 -504.30002"/>
+		<vertex pos="520.35004 -514.10004"/>
+		<vertex pos="540.75 524.10004"/>
+		<vertex pos="-519.90002 520.40002"/>
+	</boundary>
+	<script file="main.lua"/>
+	<script file="sandbox.lua"/>
+	<instance pos="0.0 -1.2 -6.60001" rot="0.0 0.0 0.0" file="MOD/hhb.xml"/>
+	<water pos="0.0 -9.05 0.0"/>
+</scene>

@@ -1,0 +1,56 @@
+<prefab version="0.7.4">
+	<group id_="835372864" open_="true" name="instance=MOD/main/Boeing 737/ragdolls/ragdoll.xml" pos="0.0 23.8 1.8" rot="0.0 0.0 0.0">
+		<group id_="1305556736" open_="true" pos="0.2 -1.4 0.0" prop0="tags=nodrag">
+			<vox id_="1487757952" pos="-0.2 0.0 0.0" prop="true" file="MOD/main/Boeing 737/ragdolls/player size CTD.vox" object="foot R">
+				<joint id_="1131679232" pos="0.05 0.1 -0.05" rot="0.0 -90.0 0.0" type="hinge" limits="0 90"/>
+			</vox>
+			<compound id_="1196629376" open_="true" tags="nodrag ragdoll" pos="0.1 1.2 0.0" prop="true">
+				<vox id_="2017124608" pos="0.0 0.0 0.1" prop="true" file="MOD/main/Boeing 737/ragdolls/player size CTD.vox" object="head"/>
+				<vox id_="1472814848" pos="0.0 -0.1 0.1" rot="0.0 0.0 0.0" prop="true" file="MOD/main/Boeing 737/ragdolls/player size CTD.vox" object="neck"/>
+			</compound>
+			<compound id_="1270230784" open_="true" pos="0.1 0.3 0.0" prop="true">
+				<vox id_="1946406912" open_="true" pos="0.0 0.1 0.1" prop="true" file="MOD/main/Boeing 737/ragdolls/player size CTD.vox" object="torso bottom">
+					<joint id_="2004999680" pos="0.1 0.05 -0.1" rot="0.0 0.0 90.0" type="hinge" limits="0 90"/>
+					<joint id_="1410945152" pos="0.1 0.05 0.0" rot="0.0 0.0 90.0" type="hinge" limits="0 90"/>
+				</vox>
+				<vox id_="2056382976" open_="true" pos="0.0 0.4 0.1" prop="true" file="MOD/main/Boeing 737/ragdolls/player size CTD.vox" object="torso">
+					<joint id_="763999808" pos="0.05 0.3 -0.2" rot="0.0 180.0 -90.0"/>
+					<joint id_="2132147328" pos="0.05 0.3 0.1" rot="0.0 0.0 90.0" collide="true"/>
+					<joint id_="1950929152" pos="0.05 0.4 -0.05" rot="90.0 -90.0 0.0" size="0.2" collide="true"/>
+				</vox>
+			</compound>
+			<vox id_="30803800" open_="true" pos="0.1 0.8 0.3" rot="0.0 0.0 0.0" prop="true" file="MOD/main/Boeing 737/ragdolls/player size CTD.vox" object="arm top L">
+				<joint id_="961668416" pos="-0.0 -0.0 -0.05" rot="0.0 0.0 -90.0" type="hinge" limits="0 90"/>
+			</vox>
+			<vox id_="1672384128" open_="true" pos="0.1 0.8 -0.1" rot="0.0 0.0 0.0" prop="true" file="MOD/main/Boeing 737/ragdolls/player size CTD.vox" object="arm top R">
+				<joint id_="653171648" pos="0.0 -0.0 -0.05" rot="0.0 0.0 -90.0" type="hinge" limits="0 90"/>
+			</vox>
+			<vox id_="1074724864" pos="0.1 0.6 0.3" prop="true" file="MOD/main/Boeing 737/ragdolls/player size CTD.vox" object="arm bottom L"/>
+			<vox id_="812106112" pos="0.1 0.6 -0.1" prop="true" file="MOD/main/Boeing 737/ragdolls/player size CTD.vox" object="arm bottom R"/>
+			<vox id_="1582397696" open_="true" pos="0.1 0.5 0.3" prop="true" file="MOD/main/Boeing 737/ragdolls/player size CTD.vox" object="hand L">
+				<joint id_="540836096" pos="-0.0 0.10001 -0.05" rot="0.0 0.0 90.0" type="hinge"/>
+			</vox>
+			<vox id_="927784256" pos="0.1 0.5 -0.1" prop="true" file="MOD/main/Boeing 737/ragdolls/player size CTD.vox" object="hand R">
+				<joint id_="467038048" pos="-0.0 0.10001 -0.05" rot="-180.0 -180.0 0.0" type="hinge"/>
+			</vox>
+			<vox id_="1887224320" pos="-0.1 0.5 0.2" rot="0.0 0.0 -90.0" prop="true" file="MOD/main/Boeing 737/ragdolls/player size CTD.vox" object="leg top L">
+				<joint id_="762230208" pos="0.0 -0.0 -0.05" rot="180.0 -180.0 0.0" type="hinge" limits="0 90"/>
+			</vox>
+			<vox id_="1088422784" pos="-0.1 0.5 0.0" rot="0.0 0.0 -90.0" prop="true" file="MOD/main/Boeing 737/ragdolls/player size CTD.vox" object="leg top R">
+				<joint id_="1994382208" pos="0.00001 -0.0 -0.05" rot="180.0 -180.0 0.0" type="hinge" limits="0 90"/>
+			</vox>
+			<vox id_="1448892800" pos="-0.2 0.4 0.2" prop="true" file="MOD/main/Boeing 737/ragdolls/player size CTD.vox" object="knee L"/>
+			<vox id_="2083057792" pos="-0.2 0.4 0.0" prop="true" file="MOD/main/Boeing 737/ragdolls/player size CTD.vox" object="knee R"/>
+			<vox id_="602968000" pos="-0.2 0.1 0.2" prop="true" file="MOD/main/Boeing 737/ragdolls/player size CTD.vox" object="leg L">
+				<joint id_="1866120448" pos="0.0 0.3 -0.05" rot="180.0 -180.0 0.0" type="hinge" limits="0 90"/>
+			</vox>
+			<vox id_="1524394880" pos="-0.2 0.1 0.0" prop="true" file="MOD/main/Boeing 737/ragdolls/player size CTD.vox" object="leg R">
+				<joint id_="791854272" pos="0.0 0.3 -0.05" rot="180.0 180.0 0.0" type="hinge" limits="0 90"/>
+			</vox>
+			<vox id_="761902528" open_="true" pos="-0.2 0.0 0.2" prop="true" file="MOD/main/Boeing 737/ragdolls/player size CTD.vox" object="foot L">
+				<joint id_="1044248832" pos="0.05 0.1 -0.05" rot="0.0 -90.0 0.0" type="hinge" limits="0 90"/>
+			</vox>
+		</group>
+	</group>
+</prefab>
+

@@ -1,0 +1,379 @@
+<prefab version="1.6.3">
+	<group name="instance=MOD/hhb.xml" pos="0.0 -1.2 -6.60001" rot="0.0 0.0 0.0">
+		<script pos="-0.1 1.2 0.9" rot="0.0 0.0 0.0" file="MOD/scripts/777.lua">
+			<vehicle tags="aircraft" pos="0.1 5.55 -6.9">
+				<body pos="-0.3 -5.55 4.2" rot="0.0 0.0 0.0" dynamic="true">
+					<group pos="0.2 0.0 2.7" rot="0.0 180.0 0.0">
+						<group name="instance=MOD/engine.xml" pos="9.3 3.25 6.8" rot="0.0 -180.0 0.0">
+							<location name="emit" tags="emit" pos="-0.05 -0.05001 -1.9" rot="0.0 0.0 0.0"/>
+							<body name="blades" pos="-0.15 -2.35001 -2.2" rot="0.0 0.0 0.0" dynamic="true">
+								<vox pos="0.1 1.8 0.2" file="MOD/main/Boeing 737/main fuselage/737 wings.vox" object="engine axis flat">
+									<group name="engine blades" pos="0.0 0.5 0.2" rot="0.0 0.0 -40.0">
+										<vox pos="0.0 0.0 -0.2" rot="0 40 0" file="MOD/main/Boeing 737/main fuselage/737 wings.vox" object="engine rear blade"/>
+										<vox pos="0.0 0.0 -0.2" rot="180 140 0" file="MOD/main/Boeing 737/main fuselage/737 wings.vox" object="engine rear blade"/>
+										<vox pos="0.0 0.0 -0.2" rot="48.1 59.2 -41.6" file="MOD/main/Boeing 737/main fuselage/737 wings.vox" object="engine rear blade"/>
+										<vox pos="0.0 0.0 -0.2" rot="-131.9 120.8 41.6" file="MOD/main/Boeing 737/main fuselage/737 wings.vox" object="engine rear blade"/>
+										<vox pos="0.0 0.0 -0.2" rot="132.0 120.8 -41.6" file="MOD/main/Boeing 737/main fuselage/737 wings.vox" object="engine rear blade"/>
+										<vox pos="0.0 0.0 -0.2" rot="-48.0 59.2 41.6" file="MOD/main/Boeing 737/main fuselage/737 wings.vox" object="engine rear blade"/>
+									</group>
+									<group name="engine blades" pos="0.0 0.5 0.2" rot="0.0 0.0 -20.0">
+										<vox pos="0.0 0.0 -0.2" rot="0 40 0" file="MOD/main/Boeing 737/main fuselage/737 wings.vox" object="engine rear blade"/>
+										<vox pos="0.0 0.0 -0.2" rot="180 140 0" file="MOD/main/Boeing 737/main fuselage/737 wings.vox" object="engine rear blade"/>
+										<vox pos="0.0 0.0 -0.2" rot="48.1 59.2 -41.6" file="MOD/main/Boeing 737/main fuselage/737 wings.vox" object="engine rear blade"/>
+										<vox pos="0.0 0.0 -0.2" rot="-131.9 120.8 41.6" file="MOD/main/Boeing 737/main fuselage/737 wings.vox" object="engine rear blade"/>
+										<vox pos="0.0 0.0 -0.2" rot="132.0 120.8 -41.6" file="MOD/main/Boeing 737/main fuselage/737 wings.vox" object="engine rear blade"/>
+										<vox pos="0.0 0.0 -0.2" rot="-48.0 59.2 41.6" file="MOD/main/Boeing 737/main fuselage/737 wings.vox" object="engine rear blade"/>
+									</group>
+									<group name="engine blades" pos="0.0 0.5 0.2" rot="0.0 0.0 0.0">
+										<vox pos="0.0 0.0 -0.2" rot="0 40 0" file="MOD/main/Boeing 737/main fuselage/737 wings.vox" object="engine rear blade"/>
+										<vox pos="0.0 0.0 -0.2" rot="180 140 0" file="MOD/main/Boeing 737/main fuselage/737 wings.vox" object="engine rear blade"/>
+										<vox pos="0.0 0.0 -0.2" rot="48.1 59.2 -41.6" file="MOD/main/Boeing 737/main fuselage/737 wings.vox" object="engine rear blade"/>
+										<vox pos="0.0 0.0 -0.2" rot="-131.9 120.8 41.6" file="MOD/main/Boeing 737/main fuselage/737 wings.vox" object="engine rear blade"/>
+										<vox pos="0.0 0.0 -0.2" rot="132.0 120.8 -41.6" file="MOD/main/Boeing 737/main fuselage/737 wings.vox" object="engine rear blade"/>
+										<vox pos="0.0 0.0 -0.2" rot="-48.0 59.2 41.6" file="MOD/main/Boeing 737/main fuselage/737 wings.vox" object="engine rear blade"/>
+									</group>
+									<joint name="blade joint" tags="engine" pos="0.0 0.5 0.2" rot="0.0 0.0 0.0" type="hinge" rotstrength="0" rotspring="0"/>
+								</vox>
+							</body>
+							<body name="blades" pos="-0.15 -2.35001 -1.7" rot="0.0 0.0 0.0" dynamic="true">
+								<vox pos="0.1 1.8 0.2" file="MOD/main/Boeing 737/main fuselage/737 wings.vox" object="engine axis flat">
+									<group name="engine blades" pos="0.0 0.5 0.2" rot="0.0 0.0 -40.0">
+										<vox pos="0.0 0.0 -0.2" rot="0 40 0" file="MOD/main/Boeing 737/main fuselage/737 wings.vox" object="engine rear blade"/>
+										<vox pos="0.0 0.0 -0.2" rot="180 140 0" file="MOD/main/Boeing 737/main fuselage/737 wings.vox" object="engine rear blade"/>
+										<vox pos="0.0 0.0 -0.2" rot="48.1 59.2 -41.6" file="MOD/main/Boeing 737/main fuselage/737 wings.vox" object="engine rear blade"/>
+										<vox pos="0.0 0.0 -0.2" rot="-131.9 120.8 41.6" file="MOD/main/Boeing 737/main fuselage/737 wings.vox" object="engine rear blade"/>
+										<vox pos="0.0 0.0 -0.2" rot="132.0 120.8 -41.6" file="MOD/main/Boeing 737/main fuselage/737 wings.vox" object="engine rear blade"/>
+										<vox pos="0.0 0.0 -0.2" rot="-48.0 59.2 41.6" file="MOD/main/Boeing 737/main fuselage/737 wings.vox" object="engine rear blade"/>
+									</group>
+									<group name="engine blades" pos="0.0 0.5 0.2" rot="0.0 0.0 -20.0">
+										<vox pos="0.0 0.0 -0.2" rot="0 40 0" file="MOD/main/Boeing 737/main fuselage/737 wings.vox" object="engine rear blade"/>
+										<vox pos="0.0 0.0 -0.2" rot="180 140 0" file="MOD/main/Boeing 737/main fuselage/737 wings.vox" object="engine rear blade"/>
+										<vox pos="0.0 0.0 -0.2" rot="48.1 59.2 -41.6" file="MOD/main/Boeing 737/main fuselage/737 wings.vox" object="engine rear blade"/>
+										<vox pos="0.0 0.0 -0.2" rot="-131.9 120.8 41.6" file="MOD/main/Boeing 737/main fuselage/737 wings.vox" object="engine rear blade"/>
+										<vox pos="0.0 0.0 -0.2" rot="132.0 120.8 -41.6" file="MOD/main/Boeing 737/main fuselage/737 wings.vox" object="engine rear blade"/>
+										<vox pos="0.0 0.0 -0.2" rot="-48.0 59.2 41.6" file="MOD/main/Boeing 737/main fuselage/737 wings.vox" object="engine rear blade"/>
+									</group>
+									<group name="engine blades" pos="0.0 0.5 0.2" rot="0.0 0.0 0.0">
+										<vox pos="0.0 0.0 -0.2" rot="0 40 0" file="MOD/main/Boeing 737/main fuselage/737 wings.vox" object="engine rear blade"/>
+										<vox pos="0.0 0.0 -0.2" rot="180 140 0" file="MOD/main/Boeing 737/main fuselage/737 wings.vox" object="engine rear blade"/>
+										<vox pos="0.0 0.0 -0.2" rot="48.1 59.2 -41.6" file="MOD/main/Boeing 737/main fuselage/737 wings.vox" object="engine rear blade"/>
+										<vox pos="0.0 0.0 -0.2" rot="-131.9 120.8 41.6" file="MOD/main/Boeing 737/main fuselage/737 wings.vox" object="engine rear blade"/>
+										<vox pos="0.0 0.0 -0.2" rot="132.0 120.8 -41.6" file="MOD/main/Boeing 737/main fuselage/737 wings.vox" object="engine rear blade"/>
+										<vox pos="0.0 0.0 -0.2" rot="-48.0 59.2 41.6" file="MOD/main/Boeing 737/main fuselage/737 wings.vox" object="engine rear blade"/>
+									</group>
+									<joint name="blade joint" tags="engine" pos="0.0 0.5 0.2" rot="0.0 0.0 0.0" type="hinge" rotstrength="0" rotspring="0"/>
+								</vox>
+							</body>
+							<body name="blades" pos="-0.15 -2.35001 -1.2" rot="0.0 0.0 0.0" dynamic="true">
+								<vox pos="0.1 1.8 0.2" file="MOD/main/Boeing 737/main fuselage/737 wings.vox" object="engine axis flat">
+									<group name="engine blades" pos="0.0 0.5 0.2" rot="0.0 0.0 -40.0">
+										<vox pos="0.0 0.0 -0.2" rot="0 40 0" file="MOD/main/Boeing 737/main fuselage/737 wings.vox" object="engine rear blade"/>
+										<vox pos="0.0 0.0 -0.2" rot="180 140 0" file="MOD/main/Boeing 737/main fuselage/737 wings.vox" object="engine rear blade"/>
+										<vox pos="0.0 0.0 -0.2" rot="48.1 59.2 -41.6" file="MOD/main/Boeing 737/main fuselage/737 wings.vox" object="engine rear blade"/>
+										<vox pos="0.0 0.0 -0.2" rot="-131.9 120.8 41.6" file="MOD/main/Boeing 737/main fuselage/737 wings.vox" object="engine rear blade"/>
+										<vox pos="0.0 0.0 -0.2" rot="132.0 120.8 -41.6" file="MOD/main/Boeing 737/main fuselage/737 wings.vox" object="engine rear blade"/>
+										<vox pos="0.0 0.0 -0.2" rot="-48.0 59.2 41.6" file="MOD/main/Boeing 737/main fuselage/737 wings.vox" object="engine rear blade"/>
+									</group>
+									<group name="engine blades" pos="0.0 0.5 0.2" rot="0.0 0.0 -20.0">
+										<vox pos="0.0 0.0 -0.2" rot="0 40 0" file="MOD/main/Boeing 737/main fuselage/737 wings.vox" object="engine rear blade"/>
+										<vox pos="0.0 0.0 -0.2" rot="180 140 0" file="MOD/main/Boeing 737/main fuselage/737 wings.vox" object="engine rear blade"/>
+										<vox pos="0.0 0.0 -0.2" rot="48.1 59.2 -41.6" file="MOD/main/Boeing 737/main fuselage/737 wings.vox" object="engine rear blade"/>
+										<vox pos="0.0 0.0 -0.2" rot="-131.9 120.8 41.6" file="MOD/main/Boeing 737/main fuselage/737 wings.vox" object="engine rear blade"/>
+										<vox pos="0.0 0.0 -0.2" rot="132.0 120.8 -41.6" file="MOD/main/Boeing 737/main fuselage/737 wings.vox" object="engine rear blade"/>
+										<vox pos="0.0 0.0 -0.2" rot="-48.0 59.2 41.6" file="MOD/main/Boeing 737/main fuselage/737 wings.vox" object="engine rear blade"/>
+									</group>
+									<group name="engine blades" pos="0.0 0.5 0.2" rot="0.0 0.0 0.0">
+										<vox pos="0.0 0.0 -0.2" rot="0 40 0" file="MOD/main/Boeing 737/main fuselage/737 wings.vox" object="engine rear blade"/>
+										<vox pos="0.0 0.0 -0.2" rot="180 140 0" file="MOD/main/Boeing 737/main fuselage/737 wings.vox" object="engine rear blade"/>
+										<vox pos="0.0 0.0 -0.2" rot="48.1 59.2 -41.6" file="MOD/main/Boeing 737/main fuselage/737 wings.vox" object="engine rear blade"/>
+										<vox pos="0.0 0.0 -0.2" rot="-131.9 120.8 41.6" file="MOD/main/Boeing 737/main fuselage/737 wings.vox" object="engine rear blade"/>
+										<vox pos="0.0 0.0 -0.2" rot="132.0 120.8 -41.6" file="MOD/main/Boeing 737/main fuselage/737 wings.vox" object="engine rear blade"/>
+										<vox pos="0.0 0.0 -0.2" rot="-48.0 59.2 41.6" file="MOD/main/Boeing 737/main fuselage/737 wings.vox" object="engine rear blade"/>
+									</group>
+									<joint name="blade joint" tags="engine" pos="0.0 0.5 0.2" rot="0.0 0.0 0.0" type="hinge" rotstrength="0" rotspring="0"/>
+								</vox>
+							</body>
+							<body name="blades" pos="-0.15 -2.35001 -3.5" rot="0.0 0.0 0.0" dynamic="true">
+								<vox pos="0.1 1.8 0.0" file="MOD/main/Boeing 737/main fuselage/737 wings.vox" object="engine axis">
+									<joint name="blade joint" tags="engine" pos="0.0 0.5 0.4" type="hinge" rotstrength="0" rotspring="0"/>
+									<group name="engine blades" pos="0.0 0.5 0.4" prop0="strength=0.3">
+										<vox pos="0.0 0.0 -0.2" rot="0 40 0" file="MOD/main/Boeing 737/main fuselage/737 wings.vox" object="engine blade"/>
+										<vox pos="0.0 0.0 -0.2" rot="180 140 0" file="MOD/main/Boeing 737/main fuselage/737 wings.vox" object="engine blade"/>
+										<vox pos="0.0 0.0 -0.2" rot="48.1 59.2 -41.6" file="MOD/main/Boeing 737/main fuselage/737 wings.vox" object="engine blade"/>
+										<vox pos="0.0 0.0 -0.2" rot="-131.9 120.8 41.6" file="MOD/main/Boeing 737/main fuselage/737 wings.vox" object="engine blade"/>
+										<vox pos="0.0 0.0 -0.2" rot="132.0 120.8 -41.6" file="MOD/main/Boeing 737/main fuselage/737 wings.vox" object="engine blade"/>
+										<vox pos="0.0 0.0 -0.2" rot="-48.0 59.2 41.6" file="MOD/main/Boeing 737/main fuselage/737 wings.vox" object="engine blade"/>
+									</group>
+									<group name="engine blades" pos="0.0 0.5 0.4" rot="0 0 -20" prop0="strength=0.3">
+										<vox pos="0.0 0.0 -0.2" rot="0 40 0" file="MOD/main/Boeing 737/main fuselage/737 wings.vox" object="engine blade"/>
+										<vox pos="0.0 0.0 -0.2" rot="180 140 0" file="MOD/main/Boeing 737/main fuselage/737 wings.vox" object="engine blade"/>
+										<vox pos="0.0 0.0 -0.2" rot="48.1 59.2 -41.6" file="MOD/main/Boeing 737/main fuselage/737 wings.vox" object="engine blade"/>
+										<vox pos="0.0 0.0 -0.2" rot="-131.9 120.8 41.6" file="MOD/main/Boeing 737/main fuselage/737 wings.vox" object="engine blade"/>
+										<vox pos="0.0 0.0 -0.2" rot="132.0 120.8 -41.6" file="MOD/main/Boeing 737/main fuselage/737 wings.vox" object="engine blade"/>
+										<vox pos="0.0 0.0 -0.2" rot="-48.0 59.2 41.6" file="MOD/main/Boeing 737/main fuselage/737 wings.vox" object="engine blade"/>
+									</group>
+									<group name="engine blades" pos="0.0 0.5 0.4" rot="0 0 -40" prop0="strength=0.3">
+										<vox pos="0.0 0.0 -0.2" rot="0 40 0" file="MOD/main/Boeing 737/main fuselage/737 wings.vox" object="engine blade"/>
+										<vox pos="0.0 0.0 -0.2" rot="180 140 0" file="MOD/main/Boeing 737/main fuselage/737 wings.vox" object="engine blade"/>
+										<vox pos="0.0 0.0 -0.2" rot="48.1 59.2 -41.6" file="MOD/main/Boeing 737/main fuselage/737 wings.vox" object="engine blade"/>
+										<vox pos="0.0 0.0 -0.2" rot="-131.9 120.8 41.6" file="MOD/main/Boeing 737/main fuselage/737 wings.vox" object="engine blade"/>
+										<vox pos="0.0 0.0 -0.2" rot="132.0 120.8 -41.6" file="MOD/main/Boeing 737/main fuselage/737 wings.vox" object="engine blade"/>
+										<vox pos="0.0 0.0 -0.2" rot="-48.0 59.2 41.6" file="MOD/main/Boeing 737/main fuselage/737 wings.vox" object="engine blade"/>
+									</group>
+								</vox>
+							</body>
+						</group>
+						<group name="instance=MOD/engine.xml" pos="-9.5 3.25 6.8" rot="0.0 -180.0 0.0">
+							<location name="emit" tags="emit" pos="-0.05 -0.05001 -1.9" rot="0.0 0.0 0.0"/>
+							<body name="blades" pos="-0.15 -2.35001 -2.2" rot="0.0 0.0 0.0" dynamic="true">
+								<vox pos="0.1 1.8 0.2" file="MOD/main/Boeing 737/main fuselage/737 wings.vox" object="engine axis flat">
+									<group name="engine blades" pos="0.0 0.5 0.2" rot="0.0 0.0 -40.0">
+										<vox pos="0.0 0.0 -0.2" rot="0 40 0" file="MOD/main/Boeing 737/main fuselage/737 wings.vox" object="engine rear blade"/>
+										<vox pos="0.0 0.0 -0.2" rot="180 140 0" file="MOD/main/Boeing 737/main fuselage/737 wings.vox" object="engine rear blade"/>
+										<vox pos="0.0 0.0 -0.2" rot="48.1 59.2 -41.6" file="MOD/main/Boeing 737/main fuselage/737 wings.vox" object="engine rear blade"/>
+										<vox pos="0.0 0.0 -0.2" rot="-131.9 120.8 41.6" file="MOD/main/Boeing 737/main fuselage/737 wings.vox" object="engine rear blade"/>
+										<vox pos="0.0 0.0 -0.2" rot="132.0 120.8 -41.6" file="MOD/main/Boeing 737/main fuselage/737 wings.vox" object="engine rear blade"/>
+										<vox pos="0.0 0.0 -0.2" rot="-48.0 59.2 41.6" file="MOD/main/Boeing 737/main fuselage/737 wings.vox" object="engine rear blade"/>
+									</group>
+									<group name="engine blades" pos="0.0 0.5 0.2" rot="0.0 0.0 -20.0">
+										<vox pos="0.0 0.0 -0.2" rot="0 40 0" file="MOD/main/Boeing 737/main fuselage/737 wings.vox" object="engine rear blade"/>
+										<vox pos="0.0 0.0 -0.2" rot="180 140 0" file="MOD/main/Boeing 737/main fuselage/737 wings.vox" object="engine rear blade"/>
+										<vox pos="0.0 0.0 -0.2" rot="48.1 59.2 -41.6" file="MOD/main/Boeing 737/main fuselage/737 wings.vox" object="engine rear blade"/>
+										<vox pos="0.0 0.0 -0.2" rot="-131.9 120.8 41.6" file="MOD/main/Boeing 737/main fuselage/737 wings.vox" object="engine rear blade"/>
+										<vox pos="0.0 0.0 -0.2" rot="132.0 120.8 -41.6" file="MOD/main/Boeing 737/main fuselage/737 wings.vox" object="engine rear blade"/>
+										<vox pos="0.0 0.0 -0.2" rot="-48.0 59.2 41.6" file="MOD/main/Boeing 737/main fuselage/737 wings.vox" object="engine rear blade"/>
+									</group>
+									<group name="engine blades" pos="0.0 0.5 0.2" rot="0.0 0.0 0.0">
+										<vox pos="0.0 0.0 -0.2" rot="0 40 0" file="MOD/main/Boeing 737/main fuselage/737 wings.vox" object="engine rear blade"/>
+										<vox pos="0.0 0.0 -0.2" rot="180 140 0" file="MOD/main/Boeing 737/main fuselage/737 wings.vox" object="engine rear blade"/>
+										<vox pos="0.0 0.0 -0.2" rot="48.1 59.2 -41.6" file="MOD/main/Boeing 737/main fuselage/737 wings.vox" object="engine rear blade"/>
+										<vox pos="0.0 0.0 -0.2" rot="-131.9 120.8 41.6" file="MOD/main/Boeing 737/main fuselage/737 wings.vox" object="engine rear blade"/>
+										<vox pos="0.0 0.0 -0.2" rot="132.0 120.8 -41.6" file="MOD/main/Boeing 737/main fuselage/737 wings.vox" object="engine rear blade"/>
+										<vox pos="0.0 0.0 -0.2" rot="-48.0 59.2 41.6" file="MOD/main/Boeing 737/main fuselage/737 wings.vox" object="engine rear blade"/>
+									</group>
+									<joint name="blade joint" tags="engine" pos="0.0 0.5 0.2" rot="0.0 0.0 0.0" type="hinge" rotstrength="0" rotspring="0"/>
+								</vox>
+							</body>
+							<body name="blades" pos="-0.15 -2.35001 -1.7" rot="0.0 0.0 0.0" dynamic="true">
+								<vox pos="0.1 1.8 0.2" file="MOD/main/Boeing 737/main fuselage/737 wings.vox" object="engine axis flat">
+									<group name="engine blades" pos="0.0 0.5 0.2" rot="0.0 0.0 -40.0">
+										<vox pos="0.0 0.0 -0.2" rot="0 40 0" file="MOD/main/Boeing 737/main fuselage/737 wings.vox" object="engine rear blade"/>
+										<vox pos="0.0 0.0 -0.2" rot="180 140 0" file="MOD/main/Boeing 737/main fuselage/737 wings.vox" object="engine rear blade"/>
+										<vox pos="0.0 0.0 -0.2" rot="48.1 59.2 -41.6" file="MOD/main/Boeing 737/main fuselage/737 wings.vox" object="engine rear blade"/>
+										<vox pos="0.0 0.0 -0.2" rot="-131.9 120.8 41.6" file="MOD/main/Boeing 737/main fuselage/737 wings.vox" object="engine rear blade"/>
+										<vox pos="0.0 0.0 -0.2" rot="132.0 120.8 -41.6" file="MOD/main/Boeing 737/main fuselage/737 wings.vox" object="engine rear blade"/>
+										<vox pos="0.0 0.0 -0.2" rot="-48.0 59.2 41.6" file="MOD/main/Boeing 737/main fuselage/737 wings.vox" object="engine rear blade"/>
+									</group>
+									<group name="engine blades" pos="0.0 0.5 0.2" rot="0.0 0.0 -20.0">
+										<vox pos="0.0 0.0 -0.2" rot="0 40 0" file="MOD/main/Boeing 737/main fuselage/737 wings.vox" object="engine rear blade"/>
+										<vox pos="0.0 0.0 -0.2" rot="180 140 0" file="MOD/main/Boeing 737/main fuselage/737 wings.vox" object="engine rear blade"/>
+										<vox pos="0.0 0.0 -0.2" rot="48.1 59.2 -41.6" file="MOD/main/Boeing 737/main fuselage/737 wings.vox" object="engine rear blade"/>
+										<vox pos="0.0 0.0 -0.2" rot="-131.9 120.8 41.6" file="MOD/main/Boeing 737/main fuselage/737 wings.vox" object="engine rear blade"/>
+										<vox pos="0.0 0.0 -0.2" rot="132.0 120.8 -41.6" file="MOD/main/Boeing 737/main fuselage/737 wings.vox" object="engine rear blade"/>
+										<vox pos="0.0 0.0 -0.2" rot="-48.0 59.2 41.6" file="MOD/main/Boeing 737/main fuselage/737 wings.vox" object="engine rear blade"/>
+									</group>
+									<group name="engine blades" pos="0.0 0.5 0.2" rot="0.0 0.0 0.0">
+										<vox pos="0.0 0.0 -0.2" rot="0 40 0" file="MOD/main/Boeing 737/main fuselage/737 wings.vox" object="engine rear blade"/>
+										<vox pos="0.0 0.0 -0.2" rot="180 140 0" file="MOD/main/Boeing 737/main fuselage/737 wings.vox" object="engine rear blade"/>
+										<vox pos="0.0 0.0 -0.2" rot="48.1 59.2 -41.6" file="MOD/main/Boeing 737/main fuselage/737 wings.vox" object="engine rear blade"/>
+										<vox pos="0.0 0.0 -0.2" rot="-131.9 120.8 41.6" file="MOD/main/Boeing 737/main fuselage/737 wings.vox" object="engine rear blade"/>
+										<vox pos="0.0 0.0 -0.2" rot="132.0 120.8 -41.6" file="MOD/main/Boeing 737/main fuselage/737 wings.vox" object="engine rear blade"/>
+										<vox pos="0.0 0.0 -0.2" rot="-48.0 59.2 41.6" file="MOD/main/Boeing 737/main fuselage/737 wings.vox" object="engine rear blade"/>
+									</group>
+									<joint name="blade joint" tags="engine" pos="0.0 0.5 0.2" rot="0.0 0.0 0.0" type="hinge" rotstrength="0" rotspring="0"/>
+								</vox>
+							</body>
+							<body name="blades" pos="-0.15 -2.35001 -1.2" rot="0.0 0.0 0.0" dynamic="true">
+								<vox pos="0.1 1.8 0.2" file="MOD/main/Boeing 737/main fuselage/737 wings.vox" object="engine axis flat">
+									<group name="engine blades" pos="0.0 0.5 0.2" rot="0.0 0.0 -40.0">
+										<vox pos="0.0 0.0 -0.2" rot="0 40 0" file="MOD/main/Boeing 737/main fuselage/737 wings.vox" object="engine rear blade"/>
+										<vox pos="0.0 0.0 -0.2" rot="180 140 0" file="MOD/main/Boeing 737/main fuselage/737 wings.vox" object="engine rear blade"/>
+										<vox pos="0.0 0.0 -0.2" rot="48.1 59.2 -41.6" file="MOD/main/Boeing 737/main fuselage/737 wings.vox" object="engine rear blade"/>
+										<vox pos="0.0 0.0 -0.2" rot="-131.9 120.8 41.6" file="MOD/main/Boeing 737/main fuselage/737 wings.vox" object="engine rear blade"/>
+										<vox pos="0.0 0.0 -0.2" rot="132.0 120.8 -41.6" file="MOD/main/Boeing 737/main fuselage/737 wings.vox" object="engine rear blade"/>
+										<vox pos="0.0 0.0 -0.2" rot="-48.0 59.2 41.6" file="MOD/main/Boeing 737/main fuselage/737 wings.vox" object="engine rear blade"/>
+									</group>
+									<group name="engine blades" pos="0.0 0.5 0.2" rot="0.0 0.0 -20.0">
+										<vox pos="0.0 0.0 -0.2" rot="0 40 0" file="MOD/main/Boeing 737/main fuselage/737 wings.vox" object="engine rear blade"/>
+										<vox pos="0.0 0.0 -0.2" rot="180 140 0" file="MOD/main/Boeing 737/main fuselage/737 wings.vox" object="engine rear blade"/>
+										<vox pos="0.0 0.0 -0.2" rot="48.1 59.2 -41.6" file="MOD/main/Boeing 737/main fuselage/737 wings.vox" object="engine rear blade"/>
+										<vox pos="0.0 0.0 -0.2" rot="-131.9 120.8 41.6" file="MOD/main/Boeing 737/main fuselage/737 wings.vox" object="engine rear blade"/>
+										<vox pos="0.0 0.0 -0.2" rot="132.0 120.8 -41.6" file="MOD/main/Boeing 737/main fuselage/737 wings.vox" object="engine rear blade"/>
+										<vox pos="0.0 0.0 -0.2" rot="-48.0 59.2 41.6" file="MOD/main/Boeing 737/main fuselage/737 wings.vox" object="engine rear blade"/>
+									</group>
+									<group name="engine blades" pos="0.0 0.5 0.2" rot="0.0 0.0 0.0">
+										<vox pos="0.0 0.0 -0.2" rot="0 40 0" file="MOD/main/Boeing 737/main fuselage/737 wings.vox" object="engine rear blade"/>
+										<vox pos="0.0 0.0 -0.2" rot="180 140 0" file="MOD/main/Boeing 737/main fuselage/737 wings.vox" object="engine rear blade"/>
+										<vox pos="0.0 0.0 -0.2" rot="48.1 59.2 -41.6" file="MOD/main/Boeing 737/main fuselage/737 wings.vox" object="engine rear blade"/>
+										<vox pos="0.0 0.0 -0.2" rot="-131.9 120.8 41.6" file="MOD/main/Boeing 737/main fuselage/737 wings.vox" object="engine rear blade"/>
+										<vox pos="0.0 0.0 -0.2" rot="132.0 120.8 -41.6" file="MOD/main/Boeing 737/main fuselage/737 wings.vox" object="engine rear blade"/>
+										<vox pos="0.0 0.0 -0.2" rot="-48.0 59.2 41.6" file="MOD/main/Boeing 737/main fuselage/737 wings.vox" object="engine rear blade"/>
+									</group>
+									<joint name="blade joint" tags="engine" pos="0.0 0.5 0.2" rot="0.0 0.0 0.0" type="hinge" rotstrength="0" rotspring="0"/>
+								</vox>
+							</body>
+							<body name="blades" pos="-0.15 -2.35001 -3.5" rot="0.0 0.0 0.0" dynamic="true">
+								<vox pos="0.1 1.8 0.0" file="MOD/main/Boeing 737/main fuselage/737 wings.vox" object="engine axis">
+									<joint name="blade joint" tags="engine" pos="0.0 0.5 0.4" type="hinge" rotstrength="0" rotspring="0"/>
+									<group name="engine blades" pos="0.0 0.5 0.4" prop0="strength=0.3">
+										<vox pos="0.0 0.0 -0.2" rot="0 40 0" file="MOD/main/Boeing 737/main fuselage/737 wings.vox" object="engine blade"/>
+										<vox pos="0.0 0.0 -0.2" rot="180 140 0" file="MOD/main/Boeing 737/main fuselage/737 wings.vox" object="engine blade"/>
+										<vox pos="0.0 0.0 -0.2" rot="48.1 59.2 -41.6" file="MOD/main/Boeing 737/main fuselage/737 wings.vox" object="engine blade"/>
+										<vox pos="0.0 0.0 -0.2" rot="-131.9 120.8 41.6" file="MOD/main/Boeing 737/main fuselage/737 wings.vox" object="engine blade"/>
+										<vox pos="0.0 0.0 -0.2" rot="132.0 120.8 -41.6" file="MOD/main/Boeing 737/main fuselage/737 wings.vox" object="engine blade"/>
+										<vox pos="0.0 0.0 -0.2" rot="-48.0 59.2 41.6" file="MOD/main/Boeing 737/main fuselage/737 wings.vox" object="engine blade"/>
+									</group>
+									<group name="engine blades" pos="0.0 0.5 0.4" rot="0 0 -20" prop0="strength=0.3">
+										<vox pos="0.0 0.0 -0.2" rot="0 40 0" file="MOD/main/Boeing 737/main fuselage/737 wings.vox" object="engine blade"/>
+										<vox pos="0.0 0.0 -0.2" rot="180 140 0" file="MOD/main/Boeing 737/main fuselage/737 wings.vox" object="engine blade"/>
+										<vox pos="0.0 0.0 -0.2" rot="48.1 59.2 -41.6" file="MOD/main/Boeing 737/main fuselage/737 wings.vox" object="engine blade"/>
+										<vox pos="0.0 0.0 -0.2" rot="-131.9 120.8 41.6" file="MOD/main/Boeing 737/main fuselage/737 wings.vox" object="engine blade"/>
+										<vox pos="0.0 0.0 -0.2" rot="132.0 120.8 -41.6" file="MOD/main/Boeing 737/main fuselage/737 wings.vox" object="engine blade"/>
+										<vox pos="0.0 0.0 -0.2" rot="-48.0 59.2 41.6" file="MOD/main/Boeing 737/main fuselage/737 wings.vox" object="engine blade"/>
+									</group>
+									<group name="engine blades" pos="0.0 0.5 0.4" rot="0 0 -40" prop0="strength=0.3">
+										<vox pos="0.0 0.0 -0.2" rot="0 40 0" file="MOD/main/Boeing 737/main fuselage/737 wings.vox" object="engine blade"/>
+										<vox pos="0.0 0.0 -0.2" rot="180 140 0" file="MOD/main/Boeing 737/main fuselage/737 wings.vox" object="engine blade"/>
+										<vox pos="0.0 0.0 -0.2" rot="48.1 59.2 -41.6" file="MOD/main/Boeing 737/main fuselage/737 wings.vox" object="engine blade"/>
+										<vox pos="0.0 0.0 -0.2" rot="-131.9 120.8 41.6" file="MOD/main/Boeing 737/main fuselage/737 wings.vox" object="engine blade"/>
+										<vox pos="0.0 0.0 -0.2" rot="132.0 120.8 -41.6" file="MOD/main/Boeing 737/main fuselage/737 wings.vox" object="engine blade"/>
+										<vox pos="0.0 0.0 -0.2" rot="-48.0 59.2 41.6" file="MOD/main/Boeing 737/main fuselage/737 wings.vox" object="engine blade"/>
+									</group>
+								</vox>
+							</body>
+						</group>
+						<group name="fuselage" pos="-0.2 0.3 0.0" prop0="texture=13 0.2">
+							<vox pos="0.2 0.0 24.4" rot="0.0 90.0 0.0" density="2.5" file="MOD/777n.vox" object="front">
+								<vox pos="17.9 0.8 -9.4" rot="0.0 0.0 0.0" strength="2" file="MOD/777n.vox" object="engineright"/>
+								<vox pos="17.9 0.8 9.4" rot="0.0 0.0 0.0" strength="2" file="MOD/777n.vox" object="engine"/>
+								<vox pos="31.7 6.1 -26.6" rot="0.0 0.0 0.0" strength="2" file="MOD/777n.vox" object="wingrights"/>
+								<vox pos="48.8 2.4 0.0" rot="0.0 0.0 0.0" density="0.5" strength="1.5" file="MOD/777n.vox" object="tail"/>
+								<vox pos="31.7 6.1 26.6" rot="0.0 0.0 0.0" strength="2" file="MOD/777n.vox" object="wingleft"/>
+								<vox pos="22.9 0.1 -12.2" rot="0.0 0.0 0.0" file="MOD/777n.vox" object="right wing"/>
+								<vox pos="22.9 0.1 12.20002" rot="0.0 0.0 0.0" file="MOD/777n.vox" object="left wings"/>
+								<vox pos="24.40001 2.1 -0.09999" rot="0.0 0.0 0.0" file="MOD/777n.vox" object="middle"/>
+								<script pos="3.4 5.0 -3.0" file="MOD/scripts/interacts.lua">
+									<body pos="-0.0 0.0 -0.1" rot="0.0 0.0 0.0" dynamic="true">
+										<vox tags="DGDoor" pos="0.0 0.0 0.1" file="MOD/777n.vox" object="door mid"/>
+										<joint tags="DG" pos="0.4 1.3 0.0" rot="90.0 -180.0 0.0" type="hinge" limits="0 150"/>
+									</body>
+								</script>
+								<script pos="20.5 5.1 3.0" file="MOD/scripts/interacts.lua">
+									<body pos="-0.1 -0.1 -0.1" rot="0.0 0.0 0.0" dynamic="true">
+										<vox tags="DGDoor" pos="0.0 0.1 0.0" rot="0.0 -180.0 0.0" file="MOD/777n.vox" object="door back"/>
+										<joint tags="DG" pos="0.4 1.4 0.1" rot="-90.0 180.0 0.0" type="hinge" limits="0 150"/>
+									</body>
+								</script>
+								<script pos="20.5 5.1 -3.0" file="MOD/scripts/interacts.lua">
+									<body pos="-0.1 -0.1 -0.1" rot="0.0 0.0 0.0" dynamic="true">
+										<vox tags="DGDoor" pos="0.0 0.1 0.1" file="MOD/777n.vox" object="door back"/>
+										<joint tags="DG" pos="0.4 1.4 0.0" rot="90.0 -180.0 0.0" type="hinge" limits="0 150"/>
+									</body>
+								</script>
+								<script pos="30.5 5.1 -3.0" file="MOD/scripts/interacts.lua">
+									<body pos="-0.1 -0.1 -0.1" rot="0.0 0.0 0.0" dynamic="true">
+										<vox tags="DGDoor" pos="0.0 0.1 0.1" file="MOD/777n.vox" object="door back"/>
+										<joint tags="DG" pos="0.4 1.4 0.0" rot="90.0 -180.0 0.0" type="hinge" limits="0 150"/>
+									</body>
+								</script>
+								<script pos="30.5 5.1 3.0" file="MOD/scripts/interacts.lua">
+									<body pos="-0.1 -0.1 -0.1" rot="0.0 0.0 0.0" dynamic="true">
+										<vox tags="DGDoor" pos="0.0 0.1 0.0" rot="0.0 -180.0 0.0" file="MOD/777n.vox" object="door back"/>
+										<joint tags="DG" pos="0.4 1.4 0.1" rot="-90.0 180.0 0.0" type="hinge" limits="0 150"/>
+									</body>
+								</script>
+								<script pos="3.4 5.0 3.0" file="MOD/scripts/interacts.lua">
+									<body pos="-0.0 0.0 -0.1" rot="0.0 0.0 0.0" dynamic="true">
+										<vox tags="DGDoor" pos="0.0 0.0 0.0" rot="0.0 -180.0 0.0" file="MOD/777n.vox" object="door mid"/>
+										<joint tags="DG" pos="0.4 1.3 0.1" rot="-90.0 180.0 0.0" type="hinge" limits="0 150"/>
+									</body>
+								</script>
+								<script pos="-6.4 5.1 2.6" file="MOD/scripts/interacts.lua">
+									<body pos="-0.1 0.0 -0.1" rot="0.0 0.0 0.0" dynamic="true">
+										<vox tags="DGDoor" pos="0.0 0.0 0.0" rot="0.0 -180.0 0.0" file="MOD/777n.vox" object="door front r"/>
+										<joint tags="DG" pos="0.4 0.5 0.3" rot="-90.0 90.0 0.0" type="hinge" limits="0 150"/>
+									</body>
+								</script>
+								<script pos="-6.4 5.1 -2.7" file="MOD/scripts/interacts.lua">
+									<body pos="-0.1 0.0 0.0" rot="0.0 0.0 0.0" dynamic="true">
+										<vox tags="DGDoor" pos="0.0 0.0 0.0" rot="0.0 -180.0 0.0" file="MOD/777n.vox" object="door front l"/>
+										<joint tags="DG" pos="0.4 0.5 -0.2" rot="90.0 -180.0 0.0" type="hinge" limits="0 150"/>
+									</body>
+								</script>
+								<group pos="20.6 4.3 -0.1" rot="0.0 -90.0 0.0">
+									<light pos="-1.05 3.25 22.6" rot="90.0 0.0 0.0" type="area" color="0.91 0.9 0.9" size="0.8 5" fogscale="0.2"/>
+									<light pos="1.15 3.25 22.6" rot="90.0 0.0 0.0" type="area" color="0.91 0.9 0.9" size="0.8 5" fogscale="0.2"/>
+									<light pos="0.05 2.8 29.25" rot="90.0 -90.0 30.0" type="area" color="0.91 0.9 0.9" size="0.5 1.4" fogscale="0.2"/>
+									<light pos="9.45 0.15 7.3" rot="130.0 0.0 0.0" type="cone" color="0.91 0.9 0.9" glare="0.2"/>
+									<light pos="-9.35 0.15 7.3" rot="130.0 0.0 0.0" type="cone" color="0.91 0.9 0.9" glare="0.2"/>
+									<light pos="-30.9 3.1 -13.2" rot="90.0 0.0 0.0" type="sphere" color="0.14 1.0 0.0" size="0.5" glare="0.1"/>
+									<light pos="31.0 3.1 -13.2" rot="90.0 0.0 0.0" type="sphere" color="1.0 0.0 0.0" size="0.5" glare="0.1"/>
+									<light pos="0.05 2.7 -39.55" rot="180.0 0.0 0.0" type="cone" color="1.0 1.0 1.0" size="0.5" glare="0.1"/>
+									<light pos="-0.2 -2.2 27.4" rot="28.5 -17.5 -9.8" type="cone" color="1.0 1.0 1.0" size="0.3" glare="0.1"/>
+									<light pos="0.25 -2.2 27.4" rot="28.5 17.5 9.8" type="cone" color="1.0 1.0 1.0" size="0.3" glare="0.1"/>
+									<light pos="-3.55 -0.2 6.05" rot="140.0 -180.0 0.0" type="cone" color="1.0 1.0 1.0" size="0.4" glare="0.1"/>
+									<light pos="3.65 -0.2 6.05" rot="140.0 -180.0 0.0" type="cone" color="1.0 1.0 1.0" size="0.4" glare="0.1"/>
+									<light pos="0.05 4.5 17.1" rot="180.0 0.0 0.0" type="sphere" color="1.0 0.0 0.0" size="0.3" glare="0.1"/>
+									<light pos="0.05 -2.2 3.15" rot="180.0 0.0 0.0" type="sphere" color="1.0 0.0 0.0" size="0.3" glare="0.1"/>
+									<light pos="1.15 3.25 16.95" rot="90.0 0.0 0.0" type="area" color="0.91 0.9 0.9" size="0.8 5" fogscale="0.2"/>
+									<light pos="-1.05 3.25 16.95" rot="90.0 0.0 0.0" type="area" color="0.91 0.9 0.9" size="0.8 5" fogscale="0.2"/>
+									<light pos="1.15 3.25 11.05" rot="90.0 0.0 0.0" type="area" color="0.91 0.9 0.9" size="0.8 5" fogscale="0.2"/>
+									<light pos="-1.05 3.25 11.05" rot="90.0 0.0 0.0" type="area" color="0.91 0.9 0.9" size="0.8 5" fogscale="0.2"/>
+									<light pos="1.15 3.25 5.2" rot="90.0 0.0 0.0" type="area" color="0.91 0.9 0.9" size="0.8 5" fogscale="0.2"/>
+									<light pos="-1.05 3.25 5.2" rot="90.0 0.0 0.0" type="area" color="0.91 0.9 0.9" size="0.8 5" fogscale="0.2"/>
+									<light pos="1.15 3.25 -0.55" rot="90.0 0.0 0.0" type="area" color="0.91 0.9 0.9" size="0.8 5" fogscale="0.2"/>
+									<light pos="-1.05 3.25 -0.55" rot="90.0 0.0 0.0" type="area" color="0.91 0.9 0.9" size="0.8 5" fogscale="0.2"/>
+									<light pos="1.15 3.25 -6.3" rot="90.0 0.0 0.0" type="area" color="0.91 0.9 0.9" size="0.8 5" fogscale="0.2"/>
+									<light pos="-1.05 3.25 -6.3" rot="90.0 0.0 0.0" type="area" color="0.91 0.9 0.9" size="0.8 5" fogscale="0.2"/>
+									<light pos="1.15 3.25 -12.4" rot="90.0 0.0 0.0" type="area" color="0.91 0.9 0.9" size="0.8 5" fogscale="0.2"/>
+									<light pos="-1.05 3.25 -12.4" rot="90.0 0.0 0.0" type="area" color="0.91 0.9 0.9" size="0.8 5" fogscale="0.2"/>
+									<light pos="-1.05 3.25 -18.1" rot="90.0 0.0 0.0" type="area" color="0.91 0.9 0.9" size="0.8 5" fogscale="0.2"/>
+									<light pos="1.15 3.25 -18.1" rot="90.0 0.0 0.0" type="area" color="0.91 0.9 0.9" size="0.8 5" fogscale="0.2"/>
+								</group>
+								<wheel pos="22.25 0.45 5.4" rot="0.0 180.0 0.0">
+									<vox tags="unbreakable" pos="-0.05 -0.65 -0.3" file="MOD/777n.vox" object="wheel back"/>
+								</wheel>
+								<wheel pos="22.25 0.45 4.9" rot="0.0 0.0 0.0">
+									<vox tags="unbreakable" pos="-0.05 -0.65 -0.3" file="MOD/777n.vox" object="wheel back"/>
+								</wheel>
+								<wheel pos="23.75 0.45 5.4" rot="0.0 180.0 0.0">
+									<vox tags="unbreakable" pos="-0.05 -0.65 -0.3" file="MOD/777n.vox" object="wheel back"/>
+								</wheel>
+								<wheel pos="23.75 0.45 4.9" rot="0.0 0.0 0.0">
+									<vox tags="unbreakable" pos="-0.05 -0.65 -0.3" file="MOD/777n.vox" object="wheel back"/>
+								</wheel>
+								<wheel pos="25.25 0.45 4.9" rot="0.0 0.0 0.0">
+									<vox tags="unbreakable" pos="-0.05 -0.65 -0.3" file="MOD/777n.vox" object="wheel back"/>
+								</wheel>
+								<wheel pos="25.25 0.45 5.4" rot="0.0 180.0 0.0">
+									<vox tags="unbreakable" pos="-0.05 -0.65 -0.3" file="MOD/777n.vox" object="wheel back"/>
+								</wheel>
+								<wheel pos="25.25 0.45 -5.50001" rot="0.0 0.0 0.0">
+									<vox tags="unbreakable" pos="-0.05 -0.65 -0.3" file="MOD/777n.vox" object="wheel back"/>
+								</wheel>
+								<wheel pos="25.25 0.45 -5.00001" rot="0.0 180.0 0.0">
+									<vox tags="unbreakable" pos="-0.05 -0.65 -0.3" file="MOD/777n.vox" object="wheel back"/>
+								</wheel>
+								<wheel pos="23.75 0.45 -5.50001" rot="0.0 0.0 0.0">
+									<vox tags="unbreakable" pos="-0.05 -0.65 -0.3" file="MOD/777n.vox" object="wheel back"/>
+								</wheel>
+								<wheel pos="23.75 0.45 -5.00001" rot="0.0 180.0 0.0">
+									<vox tags="unbreakable" pos="-0.05 -0.65 -0.3" file="MOD/777n.vox" object="wheel back"/>
+								</wheel>
+								<wheel pos="22.25 0.45 -5.50002" rot="0.0 0.0 0.0">
+									<vox tags="unbreakable" pos="-0.05 -0.65 -0.3" file="MOD/777n.vox" object="wheel back"/>
+								</wheel>
+								<wheel pos="-6.35005 0.25 -0.05001" rot="0.0 0.0 0.0">
+									<vox tags="unbreakable" pos="-0.05 -0.55 0.05" file="MOD/777n.vox" object="front wheels"/>
+								</wheel>
+								<wheel pos="22.25 0.45 -5.00002" rot="0.0 180.0 0.0">
+									<vox tags="unbreakable" pos="-0.05 -0.65 -0.3" file="MOD/777n.vox" object="wheel back"/>
+								</wheel>
+							</vox>
+						</group>
+					</group>
+				</body>
+			</vehicle>
+		</script>
+	</group>
+</prefab>
